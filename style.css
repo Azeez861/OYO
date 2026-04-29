@@ -1,0 +1,200 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    overflow: hidden;
+}
+
+.containal{
+    background-color: #0b7423;
+    height: 90vh;
+    opacity: 0.9;
+    margin: auto;
+    width: 60%;
+    margin-top: 5vh;
+    border-radius: 10px;
+
+}
+section{
+    background-image: url('img/state.png');
+    background-repeat: no-repeat;
+    height:90vh;
+    background-size: contain;
+    background-position: center;
+}
+
+.color{
+    background-color: rgb(128, 202, 16);
+    height: 25vh;
+    width: 23%;
+    border-radius:  5vh 0 100vh 0;
+}
+
+.image{
+    display: flex;
+    flex-direction: column;
+}
+
+img{
+    width: 17%;
+    margin-top: -28vh;
+    margin-left: 6vh;
+}
+
+.images{
+     width: 17%;
+    margin-top: -5vh;
+    margin-left: 6vh;
+}
+
+.call{
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:  rgb(128, 202, 16);
+    padding-inline: 15px;
+}
+
+.calls{
+    font-size: 35px;
+    color: white;
+    padding-inline: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.text-call{
+    margin-top: 10vh;
+}
+
+.scan{
+    font-size: 35px;
+    color: white;
+    padding-inline: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-top: 40px;
+}
+
+.text{
+    display: flex;
+    margin-top: -87vh;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+
+}
+
+.text h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 50px;
+}
+
+.h2text{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 35px;
+}
+
+.texth2{
+    padding-top: 5px;
+    letter-spacing:px;
+    font-size: 43px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.text-h2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 32px;
+}
+
+.text-gap{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.span{
+    width: 7px;
+    height: 10vh;
+    margin-top: 10px;
+    background-color: black;
+}
+
+.text-2025{
+    margin-left: 55vh;
+    display: flex;
+    flex-direction: column;
+    line-height: 60px;
+    padding-top: 25px;
+}
+
+.t-2025{
+    color: rgb(128, 202, 16);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 60px;
+    margin-left: 23vh;
+}
+
+.text-number{
+    color: white;
+    font-size: 48px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.text-image{
+    margin-left: 44rem;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.image-text{
+    width: 70%;
+    margin-top: -31vh;
+}
+
+.textp{
+    color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: 6vh;
+    font-size: 12px;
+}
+
+.image-texts{
+    width: 90%;
+    margin-top: 1vh;
+    margin-left: -0vh;
+}
+
+.imagetext{
+    margin-top: 27vh;
+    margin-left: 30vh;
+    display: flex;
+
+}
+
+.car{
+    width: 30%;
+}
+
+.cars{
+    width: 50%;
+    z-index: 100;
+
+}
+
+.serial{
+    display: flex;
+    flex-direction: column;
+    margin-left: -300px;
+    text-align: center;
+    transform: rotate(270deg);
+    color:  #abefab;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    margin-top: -60px;
+}
+
+
+
